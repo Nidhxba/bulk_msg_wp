@@ -1,0 +1,12 @@
+Hi {name},
+
+We are organizing a webinar on Remote Sensing & Smart Agriculture.
+
+📅 Date: 25 March
+⏰ Time: 7:00 PM
+
+Join here:
+{link}
+
+Regards,  
+Team XbosonAI
